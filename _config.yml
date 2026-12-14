@@ -26,7 +26,7 @@ author:
   avatar           : "jetsquare.png"
   name             : "Jet Lin"
   pronouns         : "He/Him" # example: "she/her"  
-  bio              : "AI engineer applying for Computer Science Masters, with a focus on AI for Science and Education"
+  bio              : "AI/ML Scientist pursuing a Master of Science in Computer Science at UC Davis, focusing on AI for Health, Education, and applied machine learning. Previously earned a B.S. in Computer Science from UC Merced.""
   location         : "San Jose"
   employer         : #"Red Brick University"
   uri              : # URL
@@ -79,7 +79,7 @@ author:
   weibo            : # Username
   wikipedia        : # Username
   xing             : # Username
-  youtube          : jet3714/videos
+  youtube          : # jet3714/videos
   zhihu            : # Username
 
 # Publication Category - The following the list of publication categories and their headings

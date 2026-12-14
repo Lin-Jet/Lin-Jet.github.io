@@ -7,6 +7,9 @@ redirect_from:
   - /about.html
 ---
 
+TCMQA: A 38K-Question Traditional Chinese Medicine Benchmark with a Licensed-Practitioner Reference
+[Read Paper Here](https://arxiv.org/abs/2609.33014)
+
 ![LLMs and Doctors Comparison Radar Chart](../images/LLMvsDoctor.png)
 largest open-source TCM benchmark with ***30k+ questions*** evaluating ***15+ models*** against crowdsourced expert physician baselines.
 
