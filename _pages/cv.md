@@ -26,6 +26,10 @@ redirect_from:
 
 ## Education
 
+**University of California, Davis** | Davis, CA
+* **Master of Science in Computer Science**
+* *September 2026 to June 2028*
+
 **University of California, Merced** | Merced, CA
 * **Bachelor of Science in Computer Science and Engineering**
 * **GPA:** 3.7/4.0
